@@ -1,7 +1,7 @@
 FRIDAY QUIZMAS TASKS
 - Coding quiz: Chapters 1–3, "Foundations of Web Development & AI"
-- Video Editing quiz: CapCut lessons, Week 1 (Monday, Wednesday, Friday)
-- Graphic Design quiz: Graphic Design slides (what it is, space, lines, alignment, Canva)
+- Video Editing quiz: Week 1 editing lessons (Monday, Wednesday, Friday)
+- Graphic Design quiz: design basics slides (what it is, space, lines, alignment)
 
 HOW IT WORKS
 1. Quizmas loader (5 seconds).
